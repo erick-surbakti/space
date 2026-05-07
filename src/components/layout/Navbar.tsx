@@ -7,13 +7,12 @@ import { usePathname } from 'next/navigation';
 import { Menu, X, Rocket } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
-import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import { Sheet, SheetContent, SheetTrigger, SheetTitle } from '@/components/ui/sheet';
 
 const navItems = [
   { label: 'Home', href: '/' },
   { label: 'About', href: '/about' },
   { label: 'Projects', href: '/projects' },
-  { label: 'Experiments', href: '/experiments' },
   { label: 'Blog', href: '/blog' },
   { label: 'Uses', href: '/uses' },
 ];
@@ -61,7 +60,7 @@ export function Navbar() {
           ))}
           <div className="ml-4 pl-4 border-l border-border">
             <Button size="sm" asChild className="rounded-full">
-              <Link href="/contact">Contact</Link>
+              <Link href="/contact">Connect</Link>
             </Button>
           </div>
         </div>
@@ -75,6 +74,7 @@ export function Navbar() {
               </Button>
             </SheetTrigger>
             <SheetContent side="right" className="bg-background/95 backdrop-blur-xl border-border">
+              <SheetTitle className="sr-only">Navigation Menu</SheetTitle>
               <div className="flex flex-col gap-6 mt-10">
                 {navItems.map((item) => (
                   <Link
@@ -89,7 +89,7 @@ export function Navbar() {
                   </Link>
                 ))}
                 <Button size="lg" asChild className="mt-4 rounded-full">
-                  <Link href="/contact">Contact</Link>
+                  <Link href="/contact">Connect</Link>
                 </Button>
               </div>
             </SheetContent>

@@ -4,7 +4,7 @@
 import { motion } from 'framer-motion';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { ArrowRight, ChevronDown, Terminal } from 'lucide-react';
+import { ArrowRight, ChevronDown, Cpu } from 'lucide-react';
 
 export function Hero() {
   return (
@@ -17,8 +17,8 @@ export function Hero() {
       >
         <div className="flex flex-col items-center gap-4">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-border bg-card/50 text-xs font-bold text-muted-foreground tracking-wider uppercase">
-            <Terminal className="w-3.5 h-3.5 text-primary" />
-            Engineering Portfolio & Experimental Lab
+            <Cpu className="w-3.5 h-3.5 text-primary" />
+            Ecosystem Architecture & Engineering
           </div>
 
           <h1 className="font-headline font-bold text-5xl md:text-7xl lg:text-8xl tracking-tight leading-[1.05]">
@@ -28,17 +28,17 @@ export function Hero() {
         </div>
 
         <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-          I'm <span className="text-foreground font-semibold">Erick Surbakti</span>, a Software Engineer focused on building robust, scalable systems and documenting my technical experiments. & The website is *Still Ongoing*
+          I'm <span className="text-foreground font-semibold">Erick Surbakti</span>, a Software Engineer dedicated to building high-performance systems and documenting technical breakthroughs.
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-4 pt-4">
           <Button size="lg" asChild className="rounded-xl h-12 px-8 text-base shadow-lg shadow-primary/10">
             <Link href="/projects">
-              Recent Projects <ArrowRight className="ml-2 w-5 h-5" />
+              View Portfolio <ArrowRight className="ml-2 w-5 h-5" />
             </Link>
           </Button>
           <Button size="lg" variant="outline" asChild className="rounded-xl h-12 px-8 text-base border-border hover:bg-card">
-            <Link href="/experiments">Enter the Lab</Link>
+            <Link href="/about">My Principles</Link>
           </Button>
         </div>
       </motion.div>

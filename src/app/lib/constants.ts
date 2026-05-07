@@ -7,55 +7,55 @@ export const SITE_CONFIG = {
   github: 'https://github.com/erick-surbakti',
   twitter: 'https://instagram.com/ericksurbaktii',
   linkedin: 'https://www.linkedin.com/in/erick-malem-ate-surbakti/',
-  bio: 'Software Engineer & Computer Science student building high-performance digital ecosystems. This is my professional portfolio and technical playground.',
+  bio: 'Software Engineer & Ecosystem Architect. Building robust, scalable digital infrastructures with an engineering-first mindset.',
   principles: [
     {
-      title: 'Engineering Rigor',
-      description: 'Applying fundamental CS principles to build predictable, high-concurrency systems.'
+      title: 'Structural Integrity',
+      description: 'Designing modular, predictable architectures that stand the test of high traffic and scale.'
     },
     {
-      title: 'The Playground Mindset',
-      description: 'Constant experimentation with emerging tech to stay ahead of the curve.'
+      title: 'Performance Centric',
+      description: 'Obsessed with latency, Core Web Vitals, and the efficiency of every byte sent to the client.'
     },
     {
-      title: 'Systems Architecture',
-      description: 'Designing modular, scalable structures that solve real-world problems.'
+      title: 'The Lab Mentality',
+      description: 'Treating development as a series of experiments to push the boundaries of modern web engineering.'
     }
   ],
   techStack: [
-    'Next.js', 'React', 'TypeScript', 'Node.js', 'PostgreSQL', 'Docker', 'AWS', 'Python', 'Tailwind CSS', 'Framer Motion', 'Genkit'
+    'Next.js', 'React', 'TypeScript', 'Node.js', 'PostgreSQL', 'Docker', 'AWS', 'Python', 'Go', 'Tailwind CSS', 'Framer Motion'
   ]
 };
 
 export const PROJECTS = [
   {
-    slug: 'Agriculture AI',
+    slug: 'agriculture-ai',
     title: 'TU-AI',
-    description: 'A real-time analytics engine processing millions of events daily with minimal latency. Built to demonstrate high-throughput data handling.',
-    tags: ['Next.js', 'PostgreSQL'],
+    description: 'A real-time analytics engine for modern agriculture. Processing sensor data to provide actionable environmental insights.',
+    tags: ['Next.js', 'PostgreSQL', 'IoT'],
     github: 'https://github.com/erick-surbakti/tu-ai',
     live: 'https://tu-ai.vercel.app',
-    image: 'https://picsum.photos/seed/proj2/800/600',
+    image: 'https://picsum.photos/seed/proj-tuai/800/600',
     featured: true
   },
   {
-    slug: 'Bruteforce Simulator',
-    title: 'Bruteforce Simulator',
-    description: 'A playground experiment integrating LLMs for workspace automation, showcasing practical GenAI implementation in productivity tools.',
-    tags: ['Python', 'FastAPI', 'React', 'Genkit'],
+    slug: 'bruteforce-simulator',
+    title: 'Passimu',
+    description: 'A cybersecurity education tool designed to simulate brute-force attacks and demonstrate password entropy.',
+    tags: ['Python', 'FastAPI', 'React'],
     github: 'https://github.com/erick-surbakti/TU-AI',
     live: 'https://passimu-bruteforcesimulator.vercel.app/',
-    image: 'https://picsum.photos/seed/proj2/800/600',
+    image: 'https://picsum.photos/seed/proj-passimu/800/600',
     featured: true
   },
   {
-    slug: 'Ongoing Uploaded',
-    title: 'Ongoing',
-    description: '.',
-    tags: ['Ongoing'],
+    slug: 'ongoing-nexus',
+    title: 'Nexus Hub',
+    description: 'A centralized dashboard for managing diverse digital assets and monitoring distributed system health.',
+    tags: ['Fullstack', 'Real-time'],
     github: 'https://github.com/erick-surbakti/',
-    live: 'https:/ericksurbakti.xyz',
-    image: 'https://picsum.photos/seed/proj2/800/600',
+    live: 'https://ericksurbakti.xyz',
+    image: 'https://picsum.photos/seed/proj-nexus/800/600',
     featured: true
   }
 ];
