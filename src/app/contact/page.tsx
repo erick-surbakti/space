@@ -40,7 +40,7 @@ export default function ContactPage() {
                 <div>
                   <h3 className="font-bold text-lg">Email me directly</h3>
                   <p className="text-muted-foreground mb-2">For serious inquiries and collaborations.</p>
-                  <a href="mailto:hello@ericksurbakti.space" className="text-primary font-bold hover:underline">hello@ericksurbakti.space</a>
+                  <a href="mailto:ericksurbaktii@gmail.com" className="text-primary font-bold hover:underline">ericksurbaktii@gmail.com</a>
                 </div>
               </div>
 

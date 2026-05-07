@@ -9,13 +9,14 @@ import { Toaster } from '@/components/ui/toaster';
 export const metadata: Metadata = {
   metadataBase: new URL('https://ericksurbakti.space'),
   title: {
-    default: 'ErickSpace | Erick Surbakti - Software Engineer',
-    template: '%s | ErickSpace',
+    default: 'Erick Surbakti | Software Engineer & Technical Playground',
+    template: '%s | Erick Surbakti',
   },
-  description: 'Computer Science student building scalable digital experiences. Explore my engineering ecosystem, AI experiments, and projects.',
+  description: 'Portfolio of Erick Surbakti, a Software Engineer specializing in scalable digital experiences and technical experiments. Exploring the intersection of engineering and innovation.',
+  keywords: ['Software Engineer', 'Full Stack Developer', 'Erick Surbakti', 'Web Development', 'Next.js Portfolio', 'AI Experiments', 'Engineering Playground'],
   openGraph: {
-    title: 'ErickSpace | Erick Surbakti',
-    description: 'Personal ecosystem and portfolio of Erick Surbakti.',
+    title: 'Erick Surbakti | Software Engineer & Technical Playground',
+    description: 'Personal engineering ecosystem and professional portfolio of Erick Surbakti.',
     url: 'https://ericksurbakti.space',
     siteName: 'ErickSpace',
     locale: 'en_US',
@@ -33,8 +34,9 @@ export const metadata: Metadata = {
     },
   },
   twitter: {
-    title: 'Erick Surbakti',
+    title: 'Erick Surbakti | Engineering Playground',
     card: 'summary_large_image',
+    creator: '@ericksurbaktii',
   },
   icons: {
     shortcut: '/favicon.ico',

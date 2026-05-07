@@ -30,7 +30,7 @@ export default function ResumePage() {
         {/* Header Info */}
         <div className="flex flex-wrap gap-x-8 gap-y-4 pb-12 border-b border-border">
           <div className="flex items-center gap-2 text-muted-foreground">
-            <Mail className="w-4 h-4 text-primary" /> hello@ericksurbakti.space
+            <Mail className="w-4 h-4 text-primary" /> ericksurbaktii@gmail.com
           </div>
           <div className="flex items-center gap-2 text-muted-foreground">
             <MapPin className="w-4 h-4 text-primary" /> Remote / Global

@@ -3,27 +3,27 @@ export const SITE_CONFIG = {
   name: 'Erick Surbakti',
   title: 'ErickSpace',
   domain: 'ericksurbakti.space',
-  email: 'hello@ericksurbakti.space',
-  github: 'https://github.com/ericksurbakti',
-  twitter: 'https://twitter.com/ericksurbakti',
-  linkedin: 'https://linkedin.com/in/ericksurbakti',
-  bio: 'Computer Science student building scalable digital experiences.',
+  email: 'ericksurbaktii@gmail.com',
+  github: 'https://github.com/erick-surbakti',
+  twitter: 'https://instagram.com/ericksurbaktii',
+  linkedin: 'https://www.linkedin.com/in/erick-malem-ate-surbakti/',
+  bio: 'Software Engineer & Computer Science student building high-performance digital ecosystems. This is my professional portfolio and technical playground.',
   principles: [
     {
-      title: 'Scalability First',
-      description: 'Designing systems that grow gracefully with load and complexity.'
+      title: 'Engineering Rigor',
+      description: 'Applying fundamental CS principles to build predictable, high-concurrency systems.'
     },
     {
-      title: 'Performance Obsessed',
-      description: 'Every millisecond counts. Optimization is a first-class citizen.'
+      title: 'The Playground Mindset',
+      description: 'Constant experimentation with emerging tech to stay ahead of the curve.'
     },
     {
-      title: 'User-Centric Design',
-      description: 'Technology should empower users, not confuse them.'
+      title: 'Systems Architecture',
+      description: 'Designing modular, scalable structures that solve real-world problems.'
     }
   ],
   techStack: [
-    'Next.js', 'React', 'TypeScript', 'Node.js', 'PostgreSQL', 'Docker', 'AWS', 'Python', 'Tailwind CSS', 'Framer Motion'
+    'Next.js', 'React', 'TypeScript', 'Node.js', 'PostgreSQL', 'Docker', 'AWS', 'Python', 'Tailwind CSS', 'Framer Motion', 'Genkit'
   ]
 };
 
@@ -31,7 +31,7 @@ export const PROJECTS = [
   {
     slug: 'nexus-analytics',
     title: 'Nexus Analytics',
-    description: 'A real-time analytics engine processing millions of events daily with minimal latency.',
+    description: 'A real-time analytics engine processing millions of events daily with minimal latency. Built to demonstrate high-throughput data handling.',
     tags: ['Next.js', 'Go', 'Redis', 'PostgreSQL'],
     github: 'https://github.com/ericksurbakti/nexus',
     live: 'https://nexus.ericksurbakti.space',
@@ -41,8 +41,8 @@ export const PROJECTS = [
   {
     slug: 'echo-ai',
     title: 'Echo AI',
-    description: 'Conversational AI platform integrating multiple LLMs for seamless workspace automation.',
-    tags: ['Python', 'FastAPI', 'React', 'OpenAI'],
+    description: 'A playground experiment integrating LLMs for workspace automation, showcasing practical GenAI implementation in productivity tools.',
+    tags: ['Python', 'FastAPI', 'React', 'Genkit'],
     github: 'https://github.com/ericksurbakti/echo-ai',
     live: 'https://echo.ericksurbakti.space',
     image: 'https://picsum.photos/seed/proj2/800/600',

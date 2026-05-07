@@ -5,25 +5,25 @@
 
 @layer base {
   :root {
-    --background: 260 15% 9%;
+    --background: 260 15% 7%;
     --foreground: 210 20% 98%;
-    --card: 260 15% 12%;
+    --card: 260 15% 10%;
     --card-foreground: 210 20% 98%;
-    --popover: 260 15% 10%;
+    --popover: 260 15% 8%;
     --popover-foreground: 210 20% 98%;
-    --primary: 266 60% 50%;
+    --primary: 266 70% 60%;
     --primary-foreground: 210 20% 98%;
-    --secondary: 222 74% 15%;
+    --secondary: 222 74% 12%;
     --secondary-foreground: 222 74% 74%;
-    --muted: 260 10% 20%;
-    --muted-foreground: 260 10% 70%;
-    --accent: 222 74% 74%;
-    --accent-foreground: 260 15% 9%;
+    --muted: 260 10% 15%;
+    --muted-foreground: 260 10% 60%;
+    --accent: 222 74% 65%;
+    --accent-foreground: 260 15% 7%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 20% 98%;
-    --border: 260 15% 20%;
-    --input: 260 15% 20%;
-    --ring: 266 60% 50%;
+    --border: 260 15% 16%;
+    --input: 260 15% 16%;
+    --ring: 266 70% 60%;
     --radius: 0.75rem;
   }
 }
@@ -33,24 +33,19 @@
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground font-body antialiased selection:bg-primary/30 selection:text-primary;
+    @apply bg-background text-foreground font-body antialiased selection:bg-primary/20 selection:text-primary;
   }
 }
 
 .glass {
-  @apply bg-background/60 backdrop-blur-md border border-white/10;
+  @apply bg-card/40 backdrop-blur-md border border-border;
 }
 
 .text-gradient {
-  @apply bg-clip-text text-transparent bg-gradient-to-r from-primary via-accent to-primary;
-}
-
-.glow-primary {
-  box-shadow: 0 0 20px -5px hsl(var(--primary));
+  @apply bg-clip-text text-transparent bg-gradient-to-br from-foreground via-primary to-foreground;
 }
 
 .grid-background {
-  background-image: linear-gradient(to right, hsl(var(--border) / 0.1) 1px, transparent 1px),
-    linear-gradient(to bottom, hsl(var(--border) / 0.1) 1px, transparent 1px);
-  background-size: 4rem 4rem;
+  background-image: radial-gradient(hsl(var(--border) / 0.5) 1px, transparent 1px);
+  background-size: 2rem 2rem;
 }
