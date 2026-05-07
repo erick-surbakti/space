@@ -28,7 +28,7 @@ export function Hero() {
         </div>
 
         <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-          I'm <span className="text-foreground font-semibold">Erick Surbakti</span>, a Software Engineer dedicated to building high-performance systems and documenting technical breakthroughs.
+          I'm <span className="text-foreground font-semibold">Erick Surbakti</span>, a Software Engineer dedicated to building high-performance systems and documenting technical breakthroughs. && Website is still ongoing! Cheers
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

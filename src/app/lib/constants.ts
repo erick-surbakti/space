@@ -50,7 +50,7 @@ export const PROJECTS = [
   },
   {
     slug: 'ongoing-nexus',
-    title: 'Nexus Hub',
+    title: 'Projectile',
     description: 'A centralized dashboard for managing diverse digital assets and monitoring distributed system health.',
     tags: ['Fullstack', 'Real-time'],
     github: 'https://github.com/erick-surbakti/',
