@@ -1,0 +1,29 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Abstract futuristic space background",
+      "imageUrl": "https://picsum.photos/seed/erick-space/1920/1080",
+      "imageHint": "abstract space"
+    },
+    {
+      "id": "project-1",
+      "description": "Scalable SaaS Platform",
+      "imageUrl": "https://picsum.photos/seed/proj1/800/600",
+      "imageHint": "dashboard software"
+    },
+    {
+      "id": "project-2",
+      "description": "AI Analytics Engine",
+      "imageUrl": "https://picsum.photos/seed/proj2/800/600",
+      "imageHint": "data visualization"
+    },
+    {
+      "id": "experiment-ai",
+      "description": "AI Image Generation Experiment",
+      "imageUrl": "https://picsum.photos/seed/ai-exp/800/600",
+      "imageHint": "artificial intelligence"
+    }
+  ]
+}
