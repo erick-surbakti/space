@@ -29,22 +29,32 @@ export const SITE_CONFIG = {
 
 export const PROJECTS = [
   {
-    slug: 'nexus-analytics',
-    title: 'Nexus Analytics',
+    slug: 'Agriculture AI',
+    title: 'TU-AI',
     description: 'A real-time analytics engine processing millions of events daily with minimal latency. Built to demonstrate high-throughput data handling.',
-    tags: ['Next.js', 'Go', 'Redis', 'PostgreSQL'],
-    github: 'https://github.com/ericksurbakti/nexus',
-    live: 'https://nexus.ericksurbakti.space',
-    image: 'https://picsum.photos/seed/proj1/800/600',
+    tags: ['Next.js', 'PostgreSQL'],
+    github: 'https://github.com/erick-surbakti/tu-ai',
+    live: 'https://tu-ai.vercel.app',
+    image: 'https://picsum.photos/seed/proj2/800/600',
     featured: true
   },
   {
-    slug: 'echo-ai',
-    title: 'Echo AI',
+    slug: 'Bruteforce Simulator',
+    title: 'Bruteforce Simulator',
     description: 'A playground experiment integrating LLMs for workspace automation, showcasing practical GenAI implementation in productivity tools.',
     tags: ['Python', 'FastAPI', 'React', 'Genkit'],
-    github: 'https://github.com/ericksurbakti/echo-ai',
-    live: 'https://echo.ericksurbakti.space',
+    github: 'https://github.com/erick-surbakti/TU-AI',
+    live: 'https://passimu-bruteforcesimulator.vercel.app/',
+    image: 'https://picsum.photos/seed/proj2/800/600',
+    featured: true
+  },
+  {
+    slug: 'Ongoing Uploaded',
+    title: 'Ongoing',
+    description: '.',
+    tags: ['Ongoing'],
+    github: 'https://github.com/erick-surbakti/',
+    live: 'https:/ericksurbakti.xyz',
     image: 'https://picsum.photos/seed/proj2/800/600',
     featured: true
   }

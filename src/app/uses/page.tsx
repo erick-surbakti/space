@@ -13,10 +13,7 @@ const setupItems = [
     category: 'Hardware',
     icon: Monitor,
     items: [
-      { name: 'MacBook Pro M2 Max', desc: '14-inch, 64GB RAM' },
-      { name: 'LG DualUp Monitor', desc: 'Main display for coding' },
-      { name: 'Keychron Q1 Pro', desc: 'Custom mechanical keyboard' },
-      { name: 'Logitech MX Master 3S', desc: 'Precise navigation' }
+      { name: 'HP14', desc: '14-inch, 8GB RAM' },
     ]
   },
   {
@@ -25,8 +22,8 @@ const setupItems = [
     items: [
       { name: 'VS Code', desc: 'Theme: Tokyo Night' },
       { name: 'Warp Terminal', desc: 'Modern AI-powered terminal' },
-      { name: 'Arc Browser', desc: 'Primary development browser' },
-      { name: 'TablePlus', desc: 'SQL database management' }
+      { name: 'Zed', desc: 'Code Editor' },
+      { name: '& Many More ~~' }
     ]
   },
   {
@@ -34,9 +31,9 @@ const setupItems = [
     icon: Layout,
     items: [
       { name: 'Notion', desc: 'The second brain' },
-      { name: 'Raycast', desc: 'Spotlight on steroids' },
-      { name: 'Linear', desc: 'Project management' },
-      { name: 'Obsidian', desc: 'Markdown knowledge base' }
+      { name: 'ChatGPT', desc: 'Math kind of stuff' },
+      { name: 'Gemini', desc: 'Deep research' },
+      { name: 'Claude', desc: 'Markdown knowledge base' }
     ]
   }
 ];
