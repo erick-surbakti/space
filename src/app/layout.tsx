@@ -14,16 +14,16 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL('https://ericksurbakti.space'),
   title: {
-    default: 'Erick Surbakti | Software Engineer & Ecosystem Architect',
+    default: 'Erick Surbakti | Ecosystem Architect & Software Engineer',
     template: '%s | Erick Surbakti',
   },
-  description: 'Professional portfolio and engineering playground of Erick Surbakti. Specializing in high-performance digital ecosystems, scalable architectures, and modern web engineering.',
-  keywords: ['Software Engineer', 'Systems Architect', 'Erick Surbakti', 'Web Performance', 'Next.js Expert', 'React Developer', 'Engineering Playground'],
+  description: 'The personal engineering playground and professional portfolio of Erick Surbakti. Focused on scalable architectures, high-performance web systems, and structural integrity.',
+  keywords: ['Software Engineer', 'Systems Architect', 'Erick Surbakti', 'Web Performance', 'Next.js Expert', 'Scalable Ecosystems', 'Engineering Playground'],
   authors: [{ name: 'Erick Surbakti', url: 'https://ericksurbakti.space' }],
   creator: 'Erick Surbakti',
   openGraph: {
-    title: 'Erick Surbakti | Software Engineer & Ecosystem Architect',
-    description: 'Deep dives into engineering, performance, and building scalable digital systems.',
+    title: 'Erick Surbakti | Ecosystem Architect & Software Engineer',
+    description: 'Documenting the process of building high-performance, scalable digital systems.',
     url: 'https://ericksurbakti.space',
     siteName: 'ErickSpace',
     images: [
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
         url: 'https://picsum.photos/seed/erick-og/1200/630',
         width: 1200,
         height: 630,
-        alt: 'Erick Surbakti - Software Engineering Portfolio',
+        alt: 'Erick Surbakti - Engineering Portfolio',
       },
     ],
     locale: 'en_US',
@@ -55,9 +55,6 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
-  verification: {
-    google: 'your-google-verification-code',
-  },
 };
 
 export default function RootLayout({
@@ -71,12 +68,12 @@ export default function RootLayout({
     "name": "Erick Surbakti",
     "url": "https://ericksurbakti.space",
     "jobTitle": "Software Engineer",
+    "description": "Software Engineer focusing on scalable digital ecosystems and modern web performance.",
     "sameAs": [
       "https://github.com/erick-surbakti",
       "https://linkedin.com/in/erick-malem-ate-surbakti/",
       "https://instagram.com/ericksurbaktii"
-    ],
-    "description": "Software Engineer focusing on scalable digital ecosystems and modern web performance."
+    ]
   };
 
   return (
